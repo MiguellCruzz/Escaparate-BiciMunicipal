@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Trabajo%20de%20la%20carrera-1F7A4D?style=for-the-badge" alt="Trabajo de la carrera">
+  <img src="https://img.shields.io/badge/Trabajo%20de%20la%20carrera-2D5BE3?style=for-the-badge" alt="Trabajo de la carrera">
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 
 <table>
   <tr><td><b>Mi papel</b></td><td>Backends, simulador y las dos webs</td></tr>
-  <tr><td><b>Cuándo</b></td><td>Septiembre – octubre 2026</td></tr>
+  <tr><td><b>Cuándo</b></td><td>Septiembre – diciembre 2026</td></tr>
   <tr><td><b>Contexto</b></td><td>Tecnologías y Sistemas Web · UCLM</td></tr>
   <tr><td><b>Estado</b></td><td>Trabajo de la carrera</td></tr>
 </table>
@@ -64,6 +64,7 @@ La asignatura pedía un sistema de alquiler de bicicletas eléctricas para ayunt
 - **El panel del ayuntamiento sigue en directo las bicis en marcha** por WebSocket, y compra bicicletas nuevas con Stripe en modo de prueba.
 - **Seguridad:** contraseñas con BCrypt, un token de sesión que los servicios validan entre sí y segundo factor con Google Authenticator.
 - **Sin carreras:** si dos personas alquilan la misma bici a la vez, solo una lo consigue, y cada fallo de un servicio externo tiene su respuesta prevista.
+- **Pruebas de extremo a extremo** con Cucumber y Playwright: un navegador real alquila una bici, comprueba que el simulador la mueve y la deja como estaba.
 
 ## Arquitectura
 
@@ -115,13 +116,14 @@ Cada servicio separa sus capas: http, services, dao, model y dto.
 | **Pruebas** | JUnit 5, Mockito y MockMvc, Cucumber, Jasmine y Karma, Playwright para extremo a extremo y JMeter para rendimiento |
 
 <p>
-  <img src="https://img.shields.io/badge/Angular-1F7A4D?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
-  <img src="https://img.shields.io/badge/Spring%20Boot-1F7A4D?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Java-1F7A4D?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/MySQL-1F7A4D?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/TypeScript-1F7A4D?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Leaflet-1F7A4D?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet">
-  <img src="https://img.shields.io/badge/Stripe-1F7A4D?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe">
+  <img src="https://img.shields.io/badge/Angular-2D5BE3?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
+  <img src="https://img.shields.io/badge/Spring%20Boot-2D5BE3?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Java-2D5BE3?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/MySQL-2D5BE3?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/TypeScript-2D5BE3?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Leaflet-2D5BE3?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet">
+  <img src="https://img.shields.io/badge/Stripe-2D5BE3?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe">
+  <img src="https://img.shields.io/badge/Playwright-2D5BE3?style=for-the-badge" alt="Playwright">
 </p>
 
 ## Cómo se trabaja
@@ -143,23 +145,23 @@ Cada servicio separa sus capas: http, services, dao, model y dto.
 <table>
   <tr>
     <td align="center" width="33%"><h1>5</h1><sub>piezas que se hablan: tres servicios en Spring Boot y dos webs en Angular</sub></td>
-    <td align="center" width="33%"><h1>151</h1><sub>clases en Java entre los backends y el simulador</sub></td>
-    <td align="center" width="33%"><h1>22</h1><sub>clases de pruebas automáticas</sub></td>
+    <td align="center" width="33%"><h1>154</h1><sub>clases en Java entre los backends y el simulador</sub></td>
+    <td align="center" width="33%"><h1>25</h1><sub>clases de pruebas en Java, más pruebas E2E con Cucumber y Playwright</sub></td>
   </tr>
 </table>
 
 ## Capturas
 
 <table>
-  <tr><td width="50%"><img src="assets/captura-1.jpg" alt="Alquiler: la estación más cercana, sus bicis con la batería de cada una y el mapa de Ciudad Real"></td><td width="50%"><img src="assets/captura-2.jpg" alt="Alquiler en curso: la bici 0076 en ruta hacia Paseo de la Universidad"></td></tr>
-  <tr><td align="center"><sub>Alquiler: la estación más cercana, sus bicis con la batería de cada una y el mapa de Ciudad Real</sub></td><td align="center"><sub>Alquiler en curso: la bici 0076 en ruta hacia Paseo de la Universidad</sub></td></tr>
-  <tr><td width="50%"><img src="assets/captura-3.jpg" alt="Panel del ayuntamiento siguiendo en el mapa las bicis que mueve el simulador"></td><td width="50%"><img src="assets/captura-4.jpg" alt="Historial de alquileres con estaciones, fechas y duración"></td></tr>
-  <tr><td align="center"><sub>Panel del ayuntamiento siguiendo en el mapa las bicis que mueve el simulador</sub></td><td align="center"><sub>Historial de alquileres con estaciones, fechas y duración</sub></td></tr>
-  <tr><td width="50%"><img src="assets/captura-5.jpg" alt="Alta del ciudadano con confirmación por correo y política de contraseñas"></td></tr>
-  <tr><td align="center"><sub>Alta del ciudadano con confirmación por correo y política de contraseñas</sub></td></tr>
+  <tr><td width="50%"><img src="assets/captura-1.jpg" alt="Alquilar: la estación más cercana, sus bicis con la batería de cada una y el mapa de Ciudad Real"></td><td width="50%"><img src="assets/captura-2.jpg" alt="Alquiler en curso: la bici 0026 va hacia Calle Noruega y se devuelve sola al llegar"></td></tr>
+  <tr><td align="center"><sub>Alquilar: la estación más cercana, sus bicis con la batería de cada una y el mapa de Ciudad Real</sub></td><td align="center"><sub>Alquiler en curso: la bici 0026 va hacia Calle Noruega y se devuelve sola al llegar</sub></td></tr>
+  <tr><td width="50%"><img src="assets/captura-3.jpg" alt="Panel del ayuntamiento: el mapa en directo con las estaciones y las bicis que mueve el simulador"></td><td width="50%"><img src="assets/captura-4.jpg" alt="Las estaciones de la ciudad por distancia y la ruta andando hasta la elegida"></td></tr>
+  <tr><td align="center"><sub>Panel del ayuntamiento: el mapa en directo con las estaciones y las bicis que mueve el simulador</sub></td><td align="center"><sub>Las estaciones de la ciudad por distancia y la ruta andando hasta la elegida</sub></td></tr>
+  <tr><td width="50%"><img src="assets/captura-5.jpg" alt="Crear cuenta: alta con firma, confirmación por correo y política de contraseñas"></td></tr>
+  <tr><td align="center"><sub>Crear cuenta: alta con firma, confirmación por correo y política de contraseñas</sub></td></tr>
 </table>
 
-<p align="center"><img src="assets/movil-7.jpg" alt="En el móvil: la bici se ha devuelto sola en su estación" width="300"><br><sub>En el móvil: la bici se ha devuelto sola en su estación</sub></p>
+<p align="center"><img src="assets/movil-7.jpg" alt="En el móvil: el alquiler en curso, con las pestañas abajo" width="300"><br><sub>En el móvil: el alquiler en curso, con las pestañas abajo</sub></p>
 
 ## Lo que aprendí
 
