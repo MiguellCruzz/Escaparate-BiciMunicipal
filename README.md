@@ -51,7 +51,7 @@ La asignatura pedía un sistema de alquiler de bicicletas eléctricas para ayunt
 <p align="center">
   <img src="assets/recorrido.gif" alt="Recorrido por BiciMunicipal" width="92%">
   <br>
-  <sub>Recorrido de medio minuto. <a href="assets/recorrido.mp4">Ver el vídeo en alta calidad</a>.</sub>
+  <sub>Recorrido de medio minuto. <a href="https://miguellcruzz.github.io/Escaparate-BiciMunicipal/assets/recorrido.mp4">Ver el vídeo en alta calidad</a>.</sub>
 </p>
 
 > [!NOTE]
